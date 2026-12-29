@@ -21,6 +21,7 @@ papers:
     topic: Mental Health Informatics
     topic_lines: [Mental Health, Informatics]
     summary: "An affordance-based framework for depression-focused mental health apps, covering monitoring and self-management, educational support, self-reflection, and decision-making support."
+    doi: https://doi.org/10.1002/pra2.70178
   - id: choi2027attitudes
     short_title: Mental health apps
     graph_subtitle: Features & attitudes
